@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 907.2208666666666 1547.8" width="907.2208666666666" height="1547.8" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="START" data-to="triage" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="356.86424999999997,76.9 356.86424999999997,124.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="triage" data-to="run_sample" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="has_samples == True" points="327.3955833333333,178.70000000000002 327.3955833333333,214.70000000000002 270.5875,214.70000000000002 270.5875,295" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="triage" data-to="prep_stress" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="has_samples == False" points="386.3329166666667,178.70000000000002 386.3329166666667,348.80000000000007 617.0013583333333,348.80000000000007 617.0013583333333,429.1 612.52275,429.1 612.52275,441.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="run_sample" data-to="run_sample" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="more samples &amp; all passed" points="184.034,312.9333333333334 174.034,312.9333333333334 174.034,330.8666666666667 184.034,330.8666666666667" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="run_sample" data-to="react" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="sample FAILED" points="241.73633333333333,348.80000000000007 241.73633333333333,538.0000000000001 187.18786666666665,538.0000000000001 187.18786666666665,931.9999999999999 361.1991499999999,931.9999999999999 361.1991499999999,943.9999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="run_sample" data-to="prep_stress" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="all samples passed" points="299.4386666666667,348.80000000000007 299.4386666666667,360.80000000000007 473.2990249999999,360.80000000000007 473.2990249999999,429.1 562.7244166666667,429.1 562.7244166666667,441.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="prep_stress" data-to="build_gen" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="587.6235833333333,478 587.6235833333333,508.00000000000006 302.8958666666666,508.00000000000006 302.8958666666666,538.0000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="prep_stress" data-to="build_ora" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="587.6235833333333,478 587.6235833333333,508.00000000000006 548.8333666666666,508.00000000000006 548.8333666666666,538.0000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="build_gen" data-to="validate" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="302.8958666666666,591.8000000000001 302.8958666666666,609.8000000000001 548.8333666666665,609.8000000000001 548.8333666666665,627.8000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="build_ora" data-to="validate" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="548.8333666666666,591.8000000000001 548.8333666666666,609.8000000000001 548.8333666666665,609.8000000000001 548.8333666666665,627.8000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="validate" data-to="prep_stress" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="oracle/gen invalid &amp; under retry cap" points="590.0723666666665,627.8000000000001 590.0723666666665,615.8000000000001 779.0628666666665,615.8000000000001 779.0628666666665,514.0000000000001 624.9723333333334,514.0000000000001 624.9723333333334,478" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="validate" data-to="stress" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="valid (or cap reached)" points="548.8333666666665,681.6 548.8333666666666,797.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="stress" data-to="stress" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="passed &amp; under max_stress_cases" points="437.8268666666666,815.8333333333333 427.8268666666666,815.8333333333333 427.8268666666666,833.7666666666667 437.8268666666666,833.7666666666667" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="stress" data-to="react" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="FAILED or exhausted" points="548.8333666666666,851.6999999999999 548.8333666666666,931.9999999999999 415.4434833333333,931.9999999999999 415.4434833333333,943.9999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="react" data-to="tools" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="tool_calls &amp; under budget" points="339.5014166666666,997.7999999999998 339.5014166666666,1009.7999999999998 160.32944999999995,1009.7999999999998 160.32944999999995,1090.1 169.0502833333333,1090.1 169.0502833333333,1108.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="tools" data-to="react" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="224.77661666666665,1108.1 224.77661666666665,1090.1 233.49744999999996,1090.1 233.49744999999996,1021.7999999999998 372.0480166666666,1021.7999999999998 372.0480166666666,997.7999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="react" data-to="propose" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="READY_TO_REPAIR / budget hit" points="404.5946166666666,997.7999999999998 404.5946166666666,1033.8 393.94494999999995,1033.8 393.94494999999995,1108.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="propose" data-to="verify" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="393.94494999999995,1161.8999999999999 393.94494999999995,1203.8999999999999 438.5157833333332,1203.8999999999999 438.5157833333332,1215.8999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="verify" data-to="react" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="not verified &amp; under max_repairs" points="522.4001166666666,1215.8999999999999 522.4001166666666,1203.8999999999999 566.9709499999999,1203.8999999999999 566.9709499999999,1033.8 437.1412166666666,1033.8 437.1412166666666,997.7999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="verify" data-to="report" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="verified OR max_repairs hit" points="480.45794999999987,1269.6999999999998 480.4579499999999,1385.9999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="report" data-to="END" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="480.4579499999999,1422.8999999999999 480.45794999999987,1470.8999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="triage" data-to="run_sample" data-label="has_samples == True">
+  <rect x="210.58749999999995" y="221.70000000000002" width="119.81800000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="270.49649999999997" y="236.85000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">has_samples == True</text>
+</g>
+<g class="edge-label" data-from="triage" data-to="prep_stress" data-label="has_samples == False">
+  <rect x="555.0013583333333" y="367.80000000000007" width="123.38200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="616.6923583333333" y="382.95000000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">has_samples == False</text>
+</g>
+<g class="edge-label" data-from="run_sample" data-to="run_sample" data-label="more samples &amp; all passed">
+  <rect x="36.01999999999998" y="306.7500000000001" width="140.014" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="106.02699999999999" y="321.9000000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">more samples &amp; all passed</text>
+</g>
+<g class="edge-label" data-from="run_sample" data-to="react" data-label="sample FAILED">
+  <rect x="141.6878666666666" y="894.6999999999999" width="90.712" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="187.0438666666666" y="909.8499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">sample FAILED</text>
+</g>
+<g class="edge-label" data-from="run_sample" data-to="prep_stress" data-label="all samples passed">
+  <rect x="419.7990249999999" y="367.80000000000007" width="106.75000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="473.1740249999999" y="382.95000000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">all samples passed</text>
+</g>
+<g class="edge-label" data-from="validate" data-to="prep_stress" data-label="oracle/gen invalid &amp; under retry cap">
+  <rect x="686.0628666666665" y="578.5000000000001" width="185.15800000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="778.6418666666666" y="593.6500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">oracle/gen invalid &amp; under retry cap</text>
+</g>
+<g class="edge-label" data-from="validate" data-to="stress" data-label="valid (or cap reached)">
+  <rect x="488.3333666666666" y="724.6" width="120.41200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="548.5393666666666" y="739.75" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">valid (or cap reached)</text>
+</g>
+<g class="edge-label" data-from="stress" data-to="stress" data-label="passed &amp; under max_stress_cases">
+  <rect x="245.26286666666658" y="833.65" width="184.564" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="337.54486666666656" y="848.8" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">passed &amp; under max_stress_cases</text>
+</g>
+<g class="edge-label" data-from="stress" data-to="react" data-label="FAILED or exhausted">
+  <rect x="488.8333666666666" y="894.6999999999999" width="119.81800000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="548.7423666666666" y="909.8499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">FAILED or exhausted</text>
+</g>
+<g class="edge-label" data-from="react" data-to="tools" data-label="tool_calls &amp; under budget">
+  <rect x="92.82944999999994" y="1028.8" width="134.66800000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="160.16344999999995" y="1043.95" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">tool_calls &amp; under budget</text>
+</g>
+<g class="edge-label" data-from="react" data-to="propose" data-label="READY_TO_REPAIR / budget hit">
+  <rect x="309.44494999999995" y="1040.8" width="168.52599999999998" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="393.7079499999999" y="1055.95" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">READY_TO_REPAIR / budget hit</text>
+</g>
+<g class="edge-label" data-from="verify" data-to="react" data-label="not verified &amp; under max_repairs">
+  <rect x="481.97094999999985" y="1040.8" width="169.71400000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="566.8279499999999" y="1055.95" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">not verified &amp; under max_repairs</text>
+</g>
+<g class="edge-label" data-from="verify" data-to="report" data-label="verified OR max_repairs hit">
+  <rect x="407.95794999999987" y="1312.6999999999998" width="144.17199999999997" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="480.0439499999999" y="1327.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">verified OR max_repairs hit</text>
+</g>
+<g class="node" data-id="START" data-label="START" data-shape="stadium">
+  <rect x="313.65925" y="40" width="86.41" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="356.86424999999997" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">START</text>
+</g>
+<g class="node" data-id="triage" data-label="1. parse_and_triage
+LLM: ProblemAnalysis" data-shape="rectangle">
+  <rect x="268.45825" y="124.9" width="176.81199999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="356.86424999999997" y="151.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="356.86424999999997" dy="-3.9000000000000012">1. parse_and_triage</tspan><tspan x="356.86424999999997" dy="16.900000000000002">LLM: ProblemAnalysis</tspan></text>
+</g>
+<g class="node" data-id="run_sample" data-label="2. run_sample_test
+Judge0: 1 sample / step" data-shape="rectangle">
+  <rect x="184.034" y="295" width="173.107" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="270.5875" y="321.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="270.5875" dy="-3.9000000000000012">2. run_sample_test</tspan><tspan x="270.5875" dy="16.900000000000002">Judge0: 1 sample / step</tspan></text>
+</g>
+<g class="node" data-id="prep_stress" data-label="3. prepare_stress" data-shape="rectangle">
+  <rect x="512.9260833333333" y="441.1" width="149.395" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="587.6235833333333" y="459.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">3. prepare_stress</text>
+</g>
+<g class="node" data-id="react" data-label="7. react_investigator
+LLM + Tools" data-shape="rectangle">
+  <rect x="306.9548166666666" y="943.9999999999999" width="162.733" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="388.3213166666666" y="970.8999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="388.3213166666666" dy="-3.9000000000000012">7. react_investigator</tspan><tspan x="388.3213166666666" dy="16.900000000000002">LLM + Tools</tspan></text>
+</g>
+<g class="node" data-id="build_gen" data-label="4a. build_generator
+LLM: Python input generator" data-shape="rectangle">
+  <rect x="198.18786666666665" y="538.0000000000001" width="209.41599999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="302.8958666666666" y="564.9000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="302.8958666666666" dy="-3.9000000000000012">4a. build_generator</tspan><tspan x="302.8958666666666" dy="16.900000000000002">LLM: Python input generator</tspan></text>
+</g>
+<g class="node" data-id="build_ora" data-label="4b. build_oracle
+LLM: Python brute-force oracle" data-shape="rectangle">
+  <rect x="435.6038666666666" y="538.0000000000001" width="226.459" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="548.8333666666666" y="564.9000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="548.8333666666666" dy="-3.9000000000000012">4b. build_oracle</tspan><tspan x="548.8333666666666" dy="16.900000000000002">LLM: Python brute-force oracle</tspan></text>
+</g>
+<g class="node" data-id="validate" data-label="5. validate_stress
+Judge0 sanity check" data-shape="rectangle">
+  <rect x="466.35536666666655" y="627.8000000000001" width="164.95600000000002" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="548.8333666666665" y="654.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="548.8333666666665" dy="-3.9000000000000012">5. validate_stress</tspan><tspan x="548.8333666666665" dy="16.900000000000002">Judge0 sanity check</tspan></text>
+</g>
+<g class="node" data-id="stress" data-label="6. run_stress_case
+Judge0: gen -&gt; oracle -&gt; buggy" data-shape="rectangle">
+  <rect x="437.8268666666666" y="797.9" width="222.013" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="548.8333666666666" y="824.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="548.8333666666666" dy="-3.9000000000000012">6. run_stress_case</tspan><tspan x="548.8333666666666" dy="16.900000000000002">Judge0: gen -&gt; oracle -&gt; buggy</tspan></text>
+</g>
+<g class="node" data-id="tools" data-label="7b. investigator_tools
+Judge0 probes" data-shape="rectangle">
+  <rect x="113.32394999999997" y="1108.1" width="167.179" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="196.91344999999995" y="1135" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="196.91344999999995" dy="-3.9000000000000012">7b. investigator_tools</tspan><tspan x="196.91344999999995" dy="16.900000000000002">Judge0 probes</tspan></text>
+</g>
+<g class="node" data-id="propose" data-label="8. propose_repair
+LLM: RepairProposal" data-shape="rectangle">
+  <rect x="308.50294999999994" y="1108.1" width="170.88399999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="393.94494999999995" y="1135" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="393.94494999999995" dy="-3.9000000000000012">8. propose_repair</tspan><tspan x="393.94494999999995" dy="16.900000000000002">LLM: RepairProposal</tspan></text>
+</g>
+<g class="node" data-id="verify" data-label="9. verify_fix
+Judge0: ALL samples + stress suite" data-shape="rectangle">
+  <rect x="354.6314499999999" y="1215.8999999999999" width="251.65299999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="480.45794999999987" y="1242.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="480.45794999999987" dy="-3.9000000000000012">9. verify_fix</tspan><tspan x="480.45794999999987" dy="16.900000000000002">Judge0: ALL samples + stress suite</tspan></text>
+</g>
+<g class="node" data-id="report" data-label="10. finalize_report" data-shape="rectangle">
+  <rect x="408.72444999999993" y="1385.9999999999998" width="143.467" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="480.4579499999999" y="1404.4499999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">10. finalize_report</text>
+</g>
+<g class="node" data-id="END" data-label="END" data-shape="stadium">
+  <rect x="446.1449499999999" y="1470.8999999999999" width="68.62599999999999" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="480.45794999999987" y="1489.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">END</text>
+</g>
+</svg>
